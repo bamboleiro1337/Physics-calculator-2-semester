@@ -13,7 +13,7 @@ m_e    = 9.11e-31    # kg
 e      = 1.6e-19     # C
 lam_C  = h / (m_e * c)   # Compton wavelength ≈ 2.426e-12 m
 
-lam0  = 20e-12      # m  (incident wavelength)
+lam0 = float(input("Enter lam0 [20e-12 m  (incident wavelength)]: ") or "20e-12")  # m  (incident wavelength)
 theta = math.pi / 2  # 90° scattering angle
 
 # 1) Change in wavelength (Compton shift)

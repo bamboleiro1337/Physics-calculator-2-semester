@@ -16,8 +16,8 @@ import math
 
 k_B     = 1.38e-23   # J/K
 e_      = 1.6e-19    # C
-delta_T = 100        # K
-mass_ratio = 10      # m_h* / m_e*
+delta_T = int(float(input("Enter delta_T [100 K]: ") or "100"))  # K
+mass_ratio = int(float(input("Enter mass_ratio [10 m_h* / m_e*]: ") or "10"))  # m_h* / m_e*
 
 delta_E_F = (3 / 4) * k_B * delta_T * math.log(mass_ratio)  # J
 delta_E_F_eV = delta_E_F / e_

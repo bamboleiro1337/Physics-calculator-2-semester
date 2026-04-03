@@ -14,10 +14,10 @@ import math
 sigma   = 5.67e-8    # W/(m²·K⁴)
 b       = 2.898e-3   # Wien's constant, m·K
 c       = 3e8        # m/s
-R_sun   = 6.96e8     # m
-M_sun   = 1.989e30   # kg
+R_sun = float(input("Enter R_sun [6.96e8 m]: ") or "6.96e8")  # m
+M_sun = float(input("Enter M_sun [1.989e30 kg]: ") or "1.989e30")  # kg
 
-lam_max = 0.48e-6    # m
+lam_max = float(input("Enter lam_max [0.48e-6 m]: ") or "0.48e-6")  # m
 
 T_sun = b / lam_max
 P_sun = 4 * math.pi * R_sun**2 * sigma * T_sun**4

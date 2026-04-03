@@ -11,8 +11,8 @@
 hbar = 1.0546e-34   # J·s
 h    = 6.626e-34    # J·s
 c    = 3e8          # m/s
-lam  = 600e-9       # m
-t    = 1e-8         # s  (mean lifetime)
+lam = float(input("Enter lam [600e-9 m]: ") or "600e-9")  # m
+t = float(input("Enter t [1e-8 s  (mean lifetime)]: ") or "1e-8")  # s  (mean lifetime)
 
 dE   = hbar / t
 dnu  = dE / h

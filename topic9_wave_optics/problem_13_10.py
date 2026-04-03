@@ -12,9 +12,9 @@
 # Minimum thickness → m = 0:
 #   d_min = lambda / (4 * n_film)
 
-lambda_nm = 550e-9   # m
-n_film = 1.2
-n_glass = 1.5
+lambda_nm = float(input("Enter lambda_nm [550e-9 m]: ") or "550e-9")  # m
+n_film = float(input("Enter n_film [1.2]: ") or "1.2")
+n_glass = float(input("Enter n_glass [1.5]: ") or "1.5")
 
 d_min = lambda_nm / (4 * n_film)
 

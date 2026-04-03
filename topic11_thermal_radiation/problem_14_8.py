@@ -10,9 +10,9 @@
 import math
 
 sigma  = 5.67e-8     # W/(m²·K⁴)
-T_sun  = 5800        # K
-R_sun  = 6.96e8      # m  (solar radius)
-d_SE   = 1.496e11    # m  (Earth–Sun distance, 1 AU)
+T_sun = int(float(input("Enter T_sun [5800 K]: ") or "5800"))  # K
+R_sun = float(input("Enter R_sun [6.96e8 m  (solar radius)]: ") or "6.96e8")  # m  (solar radius)
+d_SE = float(input("Enter d_SE [1.496e11 m  (Earth–Sun distance, 1 AU)]: ") or "1.496e11")  # m  (Earth–Sun distance, 1 AU)
 
 exitance = sigma * T_sun**4               # W/m² at solar surface
 solar_constant = exitance * (R_sun / d_SE) ** 2

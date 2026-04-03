@@ -9,8 +9,8 @@ import math
 
 sigma = 5.67e-8    # W/(m²·K⁴)
 b     = 2.898e-3   # Wien's constant, m·K
-P     = 10e3       # W
-lam_max = 700e-9   # m
+P = float(input("Enter P [10e3 W]: ") or "10e3")  # W
+lam_max = float(input("Enter lam_max [700e-9 m]: ") or "700e-9")  # m
 
 T = b / lam_max
 A = P / (sigma * T**4)

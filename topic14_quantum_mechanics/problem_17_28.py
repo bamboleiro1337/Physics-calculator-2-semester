@@ -7,8 +7,8 @@
 # Gap between n and n+1:  Delta_E_n = E_{n+1} - E_n = (2n+1) * E1
 # Ratio: Delta_E_1 / Delta_E_10 = (2*1+1) / (2*10+1) = 3/21
 
-n1 = 1
-n2 = 10
+n1 = int(float(input("Enter n1 [1]: ") or "1"))
+n2 = int(float(input("Enter n2 [10]: ") or "10"))
 
 gap1 = 2 * n1 + 1   # in units of E1
 gap2 = 2 * n2 + 1

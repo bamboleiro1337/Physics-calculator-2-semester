@@ -29,10 +29,10 @@
 import math
 
 R = 8.314
-nu = 1.0          # 1 mol
-T1 = 580          # K  (heater)
-T2 = 290          # K  (cooler)
-V_ratio = 10      # V_max / V_min
+nu = float(input("Enter nu [1.0 1 mol]: ") or "1.0")  # 1 mol
+T1 = int(float(input("Enter T1 [580 K  (heater)]: ") or "580"))  # K  (heater)
+T2 = int(float(input("Enter T2 [290 K  (cooler)]: ") or "290"))  # K  (cooler)
+V_ratio = int(float(input("Enter V_ratio [10 V_max / V_min]: ") or "10"))  # V_max / V_min
 gamma = 7 / 5     # diatomic gas
 
 eta = 1 - T2 / T1

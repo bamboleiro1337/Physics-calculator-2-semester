@@ -18,12 +18,12 @@ import math
 hbar = 1.0546e-34   # J·s
 m_e  = 9.11e-31     # kg
 k_B  = 1.38e-23     # J/K
-L    = 0.1e-6       # m
+L = float(input("Enter L [0.1e-6 m]: ") or "0.1e-6")  # m
 
 E1 = (math.pi**2 * hbar**2) / (2 * m_e * L**2)
 
-T1 = 1.0    # K
-T2 = 10.0   # K
+T1 = float(input("Enter T1 [1.0 K]: ") or "1.0")  # K
+T2 = float(input("Enter T2 [10.0 K]: ") or "10.0")  # K
 
 n1 = math.sqrt(k_B * T1 / E1)
 n2 = math.sqrt(k_B * T2 / E1)

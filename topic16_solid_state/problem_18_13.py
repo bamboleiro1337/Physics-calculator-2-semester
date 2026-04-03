@@ -12,8 +12,8 @@ m_e   = 9.11e-31     # kg
 e_    = 1.6e-19      # C
 N_A   = 6.022e23     # mol^-1
 
-rho = 10.5e3         # kg/m^3
-M   = 0.108          # kg/mol
+rho = float(input("Enter rho [10.5e3 kg/m^3]: ") or "10.5e3")  # kg/m^3
+M = float(input("Enter M [0.108 kg/mol]: ") or "0.108")  # kg/mol
 
 # Conduction electron density
 n = rho * N_A / M    # m^-3

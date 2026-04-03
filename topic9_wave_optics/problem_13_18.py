@@ -13,8 +13,8 @@
 
 import math
 
-lam = 600e-9    # wavelength, m
-D = 6e-3        # aperture diameter, m
+lam = float(input("Enter lam [600e-9 wavelength, m]: ") or "600e-9")  # wavelength, m
+D = float(input("Enter D [6e-3 aperture diameter, m]: ") or "6e-3")  # aperture diameter, m
 r = D / 2       # aperture radius, m
 b = 3.0         # screen distance, m
 

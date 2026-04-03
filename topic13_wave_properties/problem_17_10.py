@@ -11,9 +11,9 @@ import math
 h   = 6.626e-34   # J·s
 m_e = 9.11e-31    # kg
 e   = 1.6e-19     # C
-V   = 30.0        # V
-d   = 50.0e-6     # m  (slit separation)
-L   = 1.00        # m  (screen distance)
+V = float(input("Enter V [30.0 V]: ") or "30.0")  # V
+d = float(input("Enter d [50.0e-6 m  (slit separation)]: ") or "50.0e-6")  # m  (slit separation)
+L = float(input("Enter L [1.00 m  (screen distance)]: ") or "1.00")  # m  (screen distance)
 
 lam     = h / math.sqrt(2 * m_e * e * V)
 delta_y = lam * L / d

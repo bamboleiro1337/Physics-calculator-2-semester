@@ -8,8 +8,8 @@
 
 h     = 6.626e-34   # J·s
 e     = 1.6e-19     # C
-r     = 10.0e-3     # m
-B     = 2.00e-3     # T
+r = float(input("Enter r [10.0e-3 m]: ") or "10.0e-3")  # m
+B = float(input("Enter B [2.00e-3 T]: ") or "2.00e-3")  # T
 q     = 2 * e       # charge of alpha particle
 
 p   = q * B * r

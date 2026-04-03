@@ -12,8 +12,8 @@
 
 import math
 
-phi_deg = 63.0          # angle between principal planes, degrees
-absorption = 0.10       # fractional absorption in each Nicol
+phi_deg = float(input("Enter phi_deg [63.0 angle between principal planes, degrees]: ") or "63.0")  # angle between principal planes, degrees
+absorption = float(input("Enter absorption [0.10 fractional absorption in each Nicol]: ") or "0.10")  # fractional absorption in each Nicol
 
 phi_rad = math.radians(phi_deg)
 cos2 = math.cos(phi_rad) ** 2

@@ -11,8 +11,8 @@ import math
 h   = 6.626e-34   # J·s
 m_e = 9.11e-31    # kg
 e   = 1.6e-19     # C
-V   = 2000        # V
-a   = 0.3e-9      # m  (lattice constant)
+V = int(float(input("Enter V [2000 V]: ") or "2000"))  # V
+a = float(input("Enter a [0.3e-9 m  (lattice constant)]: ") or "0.3e-9")  # m  (lattice constant)
 
 lam = h / math.sqrt(2 * m_e * e * V)
 

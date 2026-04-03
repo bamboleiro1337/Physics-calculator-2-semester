@@ -11,10 +11,10 @@
 
 import math
 
-slits_per_mm = 100          # slits/mm
+slits_per_mm = int(float(input("Enter slits_per_mm [100 slits/mm]: ") or "100"))  # slits/mm
 d = 1e-3 / slits_per_mm    # grating period, m  (= 10 µm)
-m = 3                       # diffraction order
-total_angle_deg = 20.0      # total rotation angle, degrees
+m = int(float(input("Enter m [3 diffraction order]: ") or "3"))  # diffraction order
+total_angle_deg = float(input("Enter total_angle_deg [20.0 total rotation angle, degrees]: ") or "20.0")  # total rotation angle, degrees
 
 theta_deg = total_angle_deg / 2   # half the total rotation = diffraction angle
 theta_rad = math.radians(theta_deg)

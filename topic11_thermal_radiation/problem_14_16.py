@@ -11,8 +11,8 @@
 
 sigma = 5.67e-8    # W/(m²·K⁴)
 b     = 2.898e-3   # Wien's constant, m·K
-T1    = 1000       # K
-T2    = 3000       # K
+T1 = int(float(input("Enter T1 [1000 K]: ") or "1000"))  # K
+T2 = int(float(input("Enter T2 [3000 K]: ") or "3000"))  # K
 
 # 1) Emissive power ratio
 M_ratio = (T2 / T1) ** 4

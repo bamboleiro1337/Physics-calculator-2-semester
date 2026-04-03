@@ -5,10 +5,10 @@
 # U = (i/2) * nu * R * T,  where nu = m / M
 
 R = 8.314        # J/(mol·K)
-m = 14e-3        # mass, kg
-M = 28e-3        # molar mass of N2, kg/mol
-T = 300          # temperature, K
-i = 5            # degrees of freedom for diatomic gas
+m = float(input("Enter m [14e-3 mass, kg]: ") or "14e-3")  # mass, kg
+M = float(input("Enter M [28e-3 molar mass of N2, kg/mol]: ") or "28e-3")  # molar mass of N2, kg/mol
+T = int(float(input("Enter T [300 temperature, K]: ") or "300"))  # temperature, K
+i = int(float(input("Enter i [5 degrees of freedom for diatomic gas]: ") or "5"))  # degrees of freedom for diatomic gas
 
 nu = m / M       # amount of substance, mol
 U = (i / 2) * nu * R * T

@@ -11,8 +11,8 @@ import math
 
 k_B     = 1.38e-23   # J/K
 e_      = 1.6e-19    # C
-T1      = 300        # K
-T2      = 350        # K
+T1 = int(float(input("Enter T1 [300 K]: ") or "300"))  # K
+T2 = int(float(input("Enter T2 [350 K]: ") or "350"))  # K
 dE      = 0.5 * e_   # J
 
 factor = dE / (2 * k_B)

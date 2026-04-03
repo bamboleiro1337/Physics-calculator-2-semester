@@ -6,11 +6,11 @@
 # Fourier's law (steady state):
 #   Q = kappa * A * (T_in - T_out) / d * t
 
-kappa = 0.20    # W/(m·K)
-A = 1.0         # m²
-d = 0.50        # m
-T_in  = 291     # K
-T_out = 243     # K
+kappa = float(input("Enter kappa [0.20 W/(m·K)]: ") or "0.20")  # W/(m·K)
+A = float(input("Enter A [1.0 m²]: ") or "1.0")  # m²
+d = float(input("Enter d [0.50 m]: ") or "0.50")  # m
+T_in = int(float(input("Enter T_in [291 K]: ") or "291"))  # K
+T_out = int(float(input("Enter T_out [243 K]: ") or "243"))  # K
 t = 24 * 3600   # seconds in one day
 
 delta_T = T_in - T_out
