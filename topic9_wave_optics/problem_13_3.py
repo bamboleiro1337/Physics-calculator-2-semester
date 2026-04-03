@@ -12,7 +12,7 @@
 # Setting equal: 7 * lambda1 = 19 * lambda2 / 2
 # => lambda2 = 14 * lambda1 / 19
 
-lambda1 = 0.6e-6  # m
+lambda1 = float(input("Enter lambda1 [0.6e-6 m]: ") or "0.6e-6")  # m
 
 lambda2 = 14 * lambda1 / 19
 

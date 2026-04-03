@@ -8,8 +8,8 @@
 import math
 
 R        = 8.314    # J/(mol·K)
-theta_D  = 350      # K  (Debye temperature of copper)
-T        = 20       # K
+theta_D = int(float(input("Enter theta_D [350 K  (Debye temperature of copper)]: ") or "350"))  # K  (Debye temperature of copper)
+T = int(float(input("Enter T [20 K]: ") or "20"))  # K
 
 C_V = (12 * math.pi**4 / 5) * R * (T / theta_D)**3
 

@@ -9,7 +9,7 @@
 
 k_B = 1.38e-23   # J/K
 e_  = 1.6e-19    # C
-T   = 300        # K
+T = int(float(input("Enter T [300 K]: ") or "300"))  # K
 dE  = 0.66 * e_  # J
 
 alpha = -dE / (2 * k_B * T**2)

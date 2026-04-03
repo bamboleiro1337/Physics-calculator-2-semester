@@ -8,8 +8,8 @@
 import math
 
 R        = 8.314    # J/(mol·K)
-theta_E  = 300      # K
-T        = 3        # K
+theta_E = int(float(input("Enter theta_E [300 K]: ") or "300"))  # K
+T = int(float(input("Enter T [3 K]: ") or "3"))  # K
 
 x  = theta_E / T    # x >> 1  => in the low-T (quantum) limit
 ex = math.exp(x)

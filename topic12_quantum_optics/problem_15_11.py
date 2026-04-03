@@ -10,8 +10,8 @@
 # Fraction: f = E_kinetic / E_photon = 1 - A / E_photon
 #             = 1 - lambda / lambda_red
 
-lam     = 0.1e-6    # m
-lam_red = 0.3e-6    # m
+lam = float(input("Enter lam [0.1e-6 m]: ") or "0.1e-6")  # m
+lam_red = float(input("Enter lam_red [0.3e-6 m]: ") or "0.3e-6")  # m
 
 fraction = 1 - lam / lam_red
 

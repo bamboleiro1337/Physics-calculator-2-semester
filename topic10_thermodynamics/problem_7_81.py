@@ -6,9 +6,9 @@
 # First law of thermodynamics: Q = delta_U + W
 # => delta_U = 0,  W = Q
 
-Q = 314  # heat absorbed, J
+Q = int(float(input("Enter Q [314 heat absorbed, J]: ") or "314"))  # heat absorbed, J
 
-delta_U = 0         # isothermal: temperature constant
+delta_U = int(float(input("Enter delta_U [0 isothermal: temperature constant]: ") or "0"))  # isothermal: temperature constant
 W = Q - delta_U     # work done by gas
 
 print("Problem 7.81 – Isothermal process")

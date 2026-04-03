@@ -9,7 +9,7 @@
 hbar  = 1.0546e-34   # J·s
 m_e   = 9.11e-31     # kg
 e     = 1.6e-19      # C
-dx    = 0.10e-9      # m
+dx = float(input("Enter dx [0.10e-9 m]: ") or "0.10e-9")  # m
 
 dp    = hbar / dx
 E_min = dp**2 / (2 * m_e)

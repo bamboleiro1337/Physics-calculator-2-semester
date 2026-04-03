@@ -8,10 +8,10 @@
 # Compare with known elements.
 
 R = 8.314
-m = 50e-3       # kg
-T1 = 295        # K
-T2 = 400        # K
-Q  = 2050       # J
+m = float(input("Enter m [50e-3 kg]: ") or "50e-3")  # kg
+T1 = int(float(input("Enter T1 [295 K]: ") or "295"))  # K
+T2 = int(float(input("Enter T2 [400 K]: ") or "400"))  # K
+Q = int(float(input("Enter Q [2050 J]: ") or "2050"))  # J
 
 delta_T = T2 - T1
 c = Q / (m * delta_T)           # J/(kg·K)

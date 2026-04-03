@@ -12,8 +12,8 @@ import math
 h   = 6.626e-34   # J·s
 c   = 3e8         # m/s
 k_B = 1.38e-23    # J/K
-T   = 300         # K  (27 °C)
-lam = 0.6943e-6   # m
+T = int(float(input("Enter T [300 K  (27 °C)]: ") or "300"))  # K  (27 °C)
+lam = float(input("Enter lam [0.6943e-6 m]: ") or "0.6943e-6")  # m
 
 delta_E = h * c / lam    # J
 exponent = -delta_E / (k_B * T)

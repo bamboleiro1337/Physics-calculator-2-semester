@@ -29,8 +29,8 @@
 
 import math
 
-T_min = 260   # K
-T_max = 520   # K
+T_min = int(float(input("Enter T_min [260 K]: ") or "260"))  # K
+T_max = int(float(input("Enter T_max [520 K]: ") or "520"))  # K
 
 eta = 1 - T_min * math.log(T_max / T_min) / (T_max - T_min)
 

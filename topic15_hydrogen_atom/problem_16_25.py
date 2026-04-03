@@ -9,8 +9,8 @@
 import math
 
 a0     = 0.0529e-9   # m  (Bohr radius)
-r      = 1e-3        # m  (1 mm)
-E_ion  = 13.6        # eV (hydrogen ionisation energy)
+r = float(input("Enter r [1e-3 m  (1 mm)]: ") or "1e-3")  # m  (1 mm)
+E_ion = float(input("Enter E_ion [13.6 eV (hydrogen ionisation energy)]: ") or "13.6")  # eV (hydrogen ionisation energy)
 e_     = 1.6e-19     # C
 
 n  = math.sqrt(r / a0)

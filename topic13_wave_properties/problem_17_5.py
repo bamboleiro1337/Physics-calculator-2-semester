@@ -6,7 +6,7 @@
 import math
 
 h   = 6.626e-34   # J·s
-m_p = 1.67e-27    # kg
+m_p = float(input("Enter m_p [1.67e-27 kg]: ") or "1.67e-27")  # kg
 e   = 1.6e-19     # C
 
 energies = [

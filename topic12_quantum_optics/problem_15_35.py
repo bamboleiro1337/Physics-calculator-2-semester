@@ -5,7 +5,7 @@ h = 6.626e-34   # J·s
 c = 3e8         # m/s
 e = 1.6e-19     # C (for eV conversion)
 
-lam = 380e-9    # m
+lam = float(input("Enter lam [380e-9 m]: ") or "380e-9")  # m
 
 E = h * c / lam           # J
 m = E / c**2              # kg  (E = mc^2)

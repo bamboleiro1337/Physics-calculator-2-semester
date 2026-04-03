@@ -21,8 +21,8 @@ hbar = 1.0546e-34   # J·s
 m_e  = 9.11e-31     # kg
 e    = 1.6e-19      # C
 
-V    = 10.0         # V
-U0   = 11.0         # eV
+V = float(input("Enter V [10.0 V]: ") or "10.0")  # V
+U0 = float(input("Enter U0 [11.0 eV]: ") or "11.0")  # eV
 E    = V            # eV  (E = eV)
 
 kappa = math.sqrt(2 * m_e * (U0 - E) * e) / hbar

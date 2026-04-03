@@ -8,8 +8,8 @@ R_H = 1.097e7   # m^-1  (Rydberg constant)
 
 # Visible range: 380–760 nm (wide definition used here)
 # Some textbooks use 400–700 nm, which gives 4 lines (n=3..6).
-lam_min_vis = 380e-9   # m
-lam_max_vis = 760e-9   # m
+lam_min_vis = float(input("Enter lam_min_vis [380e-9 m]: ") or "380e-9")  # m
+lam_max_vis = float(input("Enter lam_max_vis [760e-9 m]: ") or "760e-9")  # m
 
 print("Problem 16.6 – Balmer series lines in the visible spectrum")
 print(f"  Visible range: {lam_min_vis * 1e9:.0f}–{lam_max_vis * 1e9:.0f} nm")

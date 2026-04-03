@@ -12,11 +12,11 @@
 import math
 
 sigma = 5.67e-8   # Stefan–Boltzmann constant, W/(m²·K⁴)
-U = 127           # V
-I = 0.31          # A
-d = 0.3e-3        # m
-L = 5e-2          # m
-epsilon = 0.31    # emissivity ratio (tungsten / black body)
+U = int(float(input("Enter U [127 V]: ") or "127"))  # V
+I = float(input("Enter I [0.31 A]: ") or "0.31")  # A
+d = float(input("Enter d [0.3e-3 m]: ") or "0.3e-3")  # m
+L = float(input("Enter L [5e-2 m]: ") or "5e-2")  # m
+epsilon = float(input("Enter epsilon [0.31 emissivity ratio (tungsten / black body)]: ") or "0.31")  # emissivity ratio (tungsten / black body)
 
 P_elec = U * I
 A = math.pi * d * L          # lateral surface area of the cylinder

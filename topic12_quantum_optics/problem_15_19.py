@@ -9,8 +9,8 @@ h = 6.626e-34   # J·s
 c = 3e8         # m/s
 e = 1.6e-19     # C
 
-lam     = 200e-9   # m
-lam_red = 310e-9   # m
+lam = float(input("Enter lam [200e-9 m]: ") or "200e-9")  # m
+lam_red = float(input("Enter lam_red [310e-9 m]: ") or "310e-9")  # m
 
 E_kin_J  = h * c * (1 / lam - 1 / lam_red)
 E_kin_eV = E_kin_J / e

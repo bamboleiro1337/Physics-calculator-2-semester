@@ -13,12 +13,12 @@
 #   W = -delta_U = -(i/2) * nu * R * (T2 - T1)   [negative for compression]
 
 R = 8.314
-m = 400e-3       # kg
-M_Ar = 40e-3     # molar mass of Ar, kg/mol
-T1 = 300         # K
-p1 = 1.00e5      # Pa
-p2 = 1.00e7      # Pa
-i = 3            # degrees of freedom for monatomic gas
+m = float(input("Enter m [400e-3 kg]: ") or "400e-3")  # kg
+M_Ar = float(input("Enter M_Ar [40e-3 molar mass of Ar, kg/mol]: ") or "40e-3")  # molar mass of Ar, kg/mol
+T1 = int(float(input("Enter T1 [300 K]: ") or "300"))  # K
+p1 = float(input("Enter p1 [1.00e5 Pa]: ") or "1.00e5")  # Pa
+p2 = float(input("Enter p2 [1.00e7 Pa]: ") or "1.00e7")  # Pa
+i = int(float(input("Enter i [3 degrees of freedom for monatomic gas]: ") or "3"))  # degrees of freedom for monatomic gas
 gamma = (i + 2) / i  # = 5/3
 
 nu = m / M_Ar    # mol

@@ -12,9 +12,9 @@
 import math
 
 c   = 3e8         # m/s
-E   = 10          # J
-tau = 0.13e-3     # s
-d   = 10e-6       # m
+E = int(float(input("Enter E [10 J]: ") or "10"))  # J
+tau = float(input("Enter tau [0.13e-3 s]: ") or "0.13e-3")  # s
+d = float(input("Enter d [10e-6 m]: ") or "10e-6")  # m
 R   = 0.5         # reflectance
 
 P = E / tau                          # W

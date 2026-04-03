@@ -10,8 +10,8 @@
 
 h   = 6.626e-34   # J·s
 e   = 1.6e-19     # C
-nu0 = 6e14        # Hz  (threshold frequency)
-V0  = 3           # V   (stopping potential)
+nu0 = float(input("Enter nu0 [6e14 Hz  (threshold frequency)]: ") or "6e14")  # Hz  (threshold frequency)
+V0 = int(float(input("Enter V0 [3 V   (stopping potential)]: ") or "3"))  # V   (stopping potential)
 
 A   = h * nu0     # work function, J
 nu  = nu0 + e * V0 / h

@@ -7,9 +7,9 @@
 #   2) heat delivered to the heat sink per cycle,
 #   3) coefficient of performance (COP).
 
-W = 2.10e3    # work per cycle, J
-T_cold = 280  # K
-T_hot  = 350  # K
+W = float(input("Enter W [2.10e3 work per cycle, J]: ") or "2.10e3")  # work per cycle, J
+T_cold = int(float(input("Enter T_cold [280 K]: ") or "280"))  # K
+T_hot = int(float(input("Enter T_hot [350 K]: ") or "350"))  # K
 
 # COP (coefficient of performance) for reverse Carnot:
 #   COP = Q_cold / W = T_cold / (T_hot - T_cold)

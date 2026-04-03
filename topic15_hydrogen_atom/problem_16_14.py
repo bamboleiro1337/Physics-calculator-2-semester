@@ -12,7 +12,7 @@ h   = 6.626e-34   # J·s
 c   = 3e8         # m/s
 e_  = 1.6e-19     # C
 
-lam = 486e-9      # m
+lam = float(input("Enter lam [486e-9 m]: ") or "486e-9")  # m
 
 E_photon_J  = h * c / lam
 E_photon_eV = E_photon_J / e_
@@ -20,8 +20,8 @@ E_photon_eV = E_photon_J / e_
 # Identify transition: Balmer series (final state n=2)
 # E_photon = 13.6*(1/n_f^2 - 1/n_i^2) with n_f=2
 # 486 nm -> n_i = 4
-n_f = 2
-n_i = 4
+n_f = int(float(input("Enter n_f [2]: ") or "2"))
+n_i = int(float(input("Enter n_i [4]: ") or "4"))
 
 KE_i_eV = 13.6 / n_i**2   # eV
 KE_f_eV = 13.6 / n_f**2   # eV
